@@ -1,0 +1,9 @@
+services:
+  medical-chatbot:
+    build: .
+    container_name: medical-ai-chatbot
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    restart: unless-stopped
